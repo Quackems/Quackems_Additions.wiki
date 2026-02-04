@@ -1,0 +1,1 @@
+New dimensions are planned for future versions of Quackems Additions. These dimensions will expand on the themes of the mod and provide new environments, resources, and challenges.
