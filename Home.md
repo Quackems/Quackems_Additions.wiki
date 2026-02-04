@@ -5,7 +5,7 @@ This mod enhances progression and exploration by introducing powerful new materi
 ## 📈Progression
 Quackems Additions is designed around late-game material progression, offering players powerful new crafting paths after standard Minecraft gear.
 The contrast between Tenebrite (dark) and Solarium (light) forms the core theme of the mod’s progression system.
-## Compatibility
+## ⚙️Compatibility
 * Mod Loader: Forge
 * Minecraft Version: 1.21.1
 * Designed to fit naturally into vanilla-style progression while expanding end-game options
