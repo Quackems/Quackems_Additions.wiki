@@ -1,0 +1,1 @@
+Armor sets crafted from Tenebrite and Solarium are also planned. Each set is intended to reflect the nature of its material, potentially offering unique traits or playstyle differences.
