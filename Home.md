@@ -17,8 +17,6 @@ Or head over to the [FAQ](https://github.com/Quackems/Quackems_Additions/wiki/%E
 Developed by Quackems' Mod Developers
 Thank you to everyone who plays, tests, and supports the mod!
 ## Links
-> [Ores](https://github.com/Quackems/Quackems_Additions/wiki/Ores)
-
 > [Discord](https://discord.gg/UVqKNPaUqd)
 
 > [Organisation](https://modrinth.com/organization/quackems-mod-developers)
