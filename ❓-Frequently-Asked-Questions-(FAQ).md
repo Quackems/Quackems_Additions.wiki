@@ -22,18 +22,18 @@ Not yet. Full tool sets and armor for Tenebrite and Solarium are planned for upc
 
 Dimensions are planned but are not currently in the mod. Future updates will expand on the themes of light and dark introduced by Solarium and Tenebrite.
 
-Q: Is this mod balanced for survival gameplay?
+### Q: Is this mod balanced for survival gameplay?
 
 Yes. Quackems Additions is designed to fit into natural Minecraft progression, with its materials aimed at late-game players.
 
-Q: Will more ores or materials be added?
+### Q: Will more ores or materials be added?
 
 Possibly! The mod is still in development, and new content may be introduced in future updates.
 
-Q: Can I use this mod in a modpack?
+### Q: Can I use this mod in a modpack?
 
 Yes, unless stated otherwise on the mod’s download page. Please provide credit to Quackems' Mod Developers.
 
-Q: Where do I report bugs or suggest features?
+### Q: Where do I report bugs or suggest features?
 
 You can report issues or share ideas through the GitHub repository’s issue tracker.
