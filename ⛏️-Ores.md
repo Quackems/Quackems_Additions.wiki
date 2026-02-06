@@ -7,7 +7,7 @@ A rare, dark-themed end-game ore tied to strength and resilience.
 
 Features:
 
-* Found deep underground
+* Found deep in The Nether
 
 * Difficult to obtain
 
